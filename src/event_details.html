@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dosis&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css" rel="stylesheet" />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+    <!-- owl carousel -->
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.default.css">
+    <!-- dropzone -->
+    <script src="https://unpkg.com/dropzone@5/dist/min/dropzone.min.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/dropzone@5/dist/min/dropzone.min.css" type="text/css" />
+    <link href="./styles.css" rel="stylesheet">
+    <title>Event details</title>
+</head>
+
+<body class="bg_event_detail_body dosis-regular">
+    <!-- header section -->
+    <header class="bg_image_opacity_header bg-[url(/src/images/about_bg_img.png)]">
+        <div class="container">
+            <div class="page_header_space">
+                <!-- navbar section -->
+                <nav class="nav_style">
+                    <div class="nav_logo_div">
+                        <img class="max-w-[350px]" src="/src/images/logo.svg" alt="logo">
+                    </div>
+                    <div class="nav-links menu_div">
+                        <ul class="nav-links_list">
+                            <li>
+                                <a class="nav_link" href="#">Home</a>
+                            </li>
+                            <li>
+                                <a class="nav_link" href="#">About us</a>
+                            </li>
+                            <li>
+                                <a class="nav_link" href="#">Event</a>
+                            </li>
+                            <li>
+                                <a class="nav_link" href="#">SERVICES</a>
+                            </li>
+                            <li>
+                                <a class="nav_link" href="#">Contact</a>
+                            </li>
+                            <li>
+                                <a href=""><button class="login_btn">Login</button></a>
+                            </li>
+                        </ul>
+                    </div>
+                    <ion-icon onclick="onToggleMenu(this)" name="menu-outline" class="menu_icon"></ion-icon>
+                </nav>
+                <!-- hero section -->
+                <h1 class="page_title">Computer Skill</h1>
+                <img class="page_title_underline_img" src="/src/images/underline_blue.svg" alt="">
+            </div>
+        </div>
+    </header>
+    <!-- event details section -->
+    <div class="container">
+        <div class="event_details_section">
+            <!-- left side -->
+            <div class="left_event_details">
+                <img src="/src/images/Mask group.png" alt="">
+                <div>
+                    <h3>Computer Skill</h3>
+                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been
+                        the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley
+                        of type and scrambled it to make a type specimen book. It has survived not only five centuries,
+                        but also the leap into electronic typesetting, remaining essentially unchanged. It was
+                        popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages,
+                        and more recently with desktop publishing software like Aldus PageMaker including versions of
+                        Lorem Ipsum.</p>
+                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been
+                        the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley
+                        of type and scrambled it to make a type specimen book. It has survived not only five centuries,
+                        but also the leap into electronic typesetting,.</p>
+                    <h4>Lorem Ipsum Text</h4>
+                    <ul>
+                        <li>Lorem Ipsum is simply dummy text of the printing and typesetting.</li>
+                        <li>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</li>
+                        <li>Lorem Ipsum is simply dummy text of the printing and.</li>
+                        <li>Lorem Ipsum is simply dummy the printing and typesetting industry.</li>
+                        <li>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</li>
+                    </ul>
+                    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been
+                        the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley
+                        of type and scrambled it to make a type specimen book. It has survived not only five centuries,
+                        but also the leap into electronic typesetting,.</p>
+                </div>
+                <div class="event_details_img_div">
+                    <img class="mb-5 sm:mb-0" src="/src/images/eventDetail1.png" alt="">
+                    <img src="/src/images/eventDetail2.png" alt="">
+                </div>
+            </div>
+            <!-- right side -->
+            <div class="right_event_details">
+                <div class="bg-white pt-[45px] pb-[41px] px-[30px]">
+                    <!-- card 1 -->
+                    <div class="right_event_card">
+                        <h5 class="event_detail_card_title">Date</h5>
+                        <h3 class="event_detail_card_data">25 <span class="text-4xl">FEB</span></h3>
+                        <img class="event_detail_card_img" src="/src/images/calenderBlue.png" alt="">
+                    </div>
+                    <!-- card 2 -->
+                    <div class="right_event_card">
+                        <h5 class="event_detail_card_title">Time</h5>
+                        <h3 class="event_detail_card_data">10:00 <span class="text-4xl">am</span></h3>
+                        <img class="event_detail_card_img" src="/src/images/clock.png" alt="">
+                    </div>
+                    <!-- card 3 -->
+                    <div class="right_event_card3">
+                        <h5 class="event_detail_card_title">Time</h5>
+                        <h3 class="event_detail_card_data3">10:00 <span class="text-4xl">am</span></h3>
+                        <img class="event_detail_card_img" src="/src/images/location_pink.svg" alt="">
+                    </div>
+                    <!-- looking card with bg img -->
+                     <div class="bg_image_opacity_looking bg-[url(/src/images/looking_bg.png)] py-[37px] px-[34px] rounded-[15px]">
+                        <div>
+                            <img class="mx-auto" src="/src/images/phone_pink_bg.svg" alt="">
+                            <h3 class="text-white text-4xl font-bold mx-auto text-center max-w-[220px] pt-[25px] pb-[43px]">Looking for help from NDIS Provider?</h3>
+                            <p class="text-white text-lg font-bold text-center pb-2">Call Anytime</p>
+                            <button class="text-2xl text-white font-bold bg-[#E300FF] w-full py-3 rounded-[15px]">02 7233 3156</button>
+                        </div>
+                     </div>
+                     <!-- tag card -->
+                      <div class="tag_card">
+                        <h3 class="tag_card_title">Populer Tags</h3>
+                        <ul class="tag_card_list">
+                            <li class="tags"><a href="">Computer Skill</a></li>
+                            <li class="tags"><a href="">Crafts</a></li>
+                            <li class="tags"><a href="">Life Skill</a></li>
+                            <li class="tags"><a href="">Life Skill</a></li>
+                            <li class="tags"><a href="">Computer Skill</a></li>
+                            <li class="tags"><a href="">Crafts</a></li>
+                            <li class="tags"><a href="">Computer Skill</a></li>
+                        </ul>
+                      </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+        <!-- form section -->
+     <div class="bg_image_opacity_header bg-[url(/src/images/book_seat_bg.png)]">
+        <div class="container">
+            <form class="contact_form_div contact_form bg-transparent" action="">
+                <h2 class="text-[#E300FF] text-5xl font-bold text-center pt-[36px]">Book A Seat</h2>
+                <p class="text-white text-xl font-semibold text-center py-10 max-w-[1010px] mx-auto">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a.</p>
+                <div class="form_grid">
+                    <input type="text" placeholder="First Name" class="grid_inputs">
+                    <input type="text" placeholder="Last Name" class="grid_inputs">
+                    <input type="text" placeholder="Email Address" class="grid_inputs">
+                    <input type="text" placeholder="Phone Number" class="grid_inputs">
+                </div>
+                <textarea name="message" id="message" placeholder="Message" class="form_text_area"></textarea>
+                <h4 class="event_form_pdf_title">Upload Your NDIS Plan (pdf)</h4>
+                <div class="form_pdf_file_div">
+                    <label for="pdf">
+                        <div class="form_pdf_img_div">
+                            <img src="/src/images/pdf-icon.png" alt="">
+                        </div>
+                    </label>
+                    <div>
+                        
+                    </div>
+                    <!-- dropzone file -->
+                    <button id="dropBtn" type="button" class="form_upload_btn">Upload</button>
+    
+                    <div class="dropzone bg-[#091952]" id="myDropzone">
+                        
+                    </div>
+                </div>
+                <div class="center_align">
+                    <button class="form_submit_btn">Submit</button>
+                </div>
+            </form>
+        </div>
+     </div>
+        
+    
+
+        <!-- on going events section -->
+        <div class="on_going_events_section_details_page md:pt-[69px] pt-6">
+            <div class="container">
+                <h2 class="on_going_title">On Going / Upcoming Events</h2>
+                <!-- on going owl slider -->
+                <div>
+                    <div id="onGoingSlider" class="owl-carousel owl-theme owl-stage">
+                        <!-- card 1 -->
+                        <div>
+                            <div class="on_going_card">
+                                <img src="/src/images/onGoingSlider.png" alt="">
+                                <div class="bg_blue_div">
+                                    <div class="bg_white_div">
+                                        <div class="location_div">
+                                            <div class="location_div_2">
+                                                <img class="calender_img w-5 h-5" src="/src/images/calenderBlue.png"
+                                                    alt="">
+                                                <p class="date_text">March 02, 2024</p>
+                                            </div>
+                                            <div class="location_div_2">
+                                                <img class="w-[15px] h-5" src="/src/images/locationBlue.png" alt="">
+                                                <p class="date_text">Sidney</p>
+                                            </div>
+                                        </div>
+                                        <h3 class="on_going_card_title">Lorem Ipsum is simply dummy text of the printing
+                                            and loremtry typesetting.</h3>
+                                        <p class="on_going_card_text barlow-regular">Lorem Ipsum is simply dummy text of
+                                            the printing and typesetting industry. Lorem has been the Lorem Ipsum is
+                                            simply</p>
+                                        <button class="on_goning_readmore_btn">Read More <img
+                                                class="on_goning_readmore_btn_arrow" src="/src/images/arrow_read.png"
+                                                alt=""></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- card 2 -->
+                        <div>
+                            <div class="on_going_card">
+                                <img src="/src/images/onGoingSlider.png" alt="">
+                                <div class="bg_blue_div">
+                                    <div class="bg_white_div">
+                                        <div class="location_div">
+                                            <div class="location_div_2">
+                                                <img class="calender_img w-5 h-5" src="/src/images/calenderBlue.png"
+                                                    alt="">
+                                                <p class="date_text">March 02, 2024</p>
+                                            </div>
+                                            <div class="location_div_2">
+                                                <img class="w-[15px] h-5" src="/src/images/locationBlue.png" alt="">
+                                                <p class="date_text">Sidney</p>
+                                            </div>
+                                        </div>
+                                        <h3 class="on_going_card_title">Lorem Ipsum is simply dummy text of the printing
+                                            and loremtry typesetting.</h3>
+                                        <p class="on_going_card_text barlow-regular">Lorem Ipsum is simply dummy text of
+                                            the printing and typesetting industry. Lorem has been the Lorem Ipsum is
+                                            simply</p>
+                                        <button class="on_goning_readmore_btn">Read More <img
+                                                class="on_goning_readmore_btn_arrow" src="/src/images/arrow_read.png"
+                                                alt=""></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- card 3 -->
+                        <div class="">
+                            <div class="on_going_card">
+                                <img src="/src/images/onGoingSlider.png" alt="">
+                                <div class="bg_blue_div">
+                                    <div class="bg_white_div">
+                                        <div class="location_div">
+                                            <div class="location_div_2">
+                                                <img class="calender_img w-5 h-5" src="/src/images/calenderBlue.png"
+                                                    alt="">
+                                                <p class="date_text">March 02, 2024</p>
+                                            </div>
+                                            <div class="location_div_2">
+                                                <img class="w-[15px] h-5" src="/src/images/locationBlue.png" alt="">
+                                                <p class="date_text">Sidney</p>
+                                            </div>
+                                        </div>
+                                        <h3 class="on_going_card_title">Lorem Ipsum is simply dummy text of the printing
+                                            and loremtry typesetting.</h3>
+                                        <p class="on_going_card_text barlow-regular">Lorem Ipsum is simply dummy text of
+                                            the printing and typesetting industry. Lorem has been the Lorem Ipsum is
+                                            simply</p>
+                                        <button class="on_goning_readmore_btn">Read More <img
+                                                class="on_goning_readmore_btn_arrow" src="/src/images/arrow_read.png"
+                                                alt=""></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- card 4 -->
+                        <div class="">
+                            <div class="on_going_card">
+                                <img src="/src/images/onGoingSlider.png" alt="">
+                                <div class="bg_blue_div">
+                                    <div class="bg_white_div">
+                                        <div class="location_div">
+                                            <div class="location_div_2">
+                                                <img class="calender_img w-5 h-5" src="/src/images/calenderBlue.png"
+                                                    alt="">
+                                                <p class="date_text">March 02, 2024</p>
+                                            </div>
+                                            <div class="location_div_2">
+                                                <img class="w-[15px] h-5" src="/src/images/locationBlue.png" alt="">
+                                                <p class="date_text">Sidney</p>
+                                            </div>
+                                        </div>
+                                        <h3 class="on_going_card_title">Lorem Ipsum is simply dummy text of the printing
+                                            and loremtry typesetting.</h3>
+                                        <p class="on_going_card_text barlow-regular">Lorem Ipsum is simply dummy text of
+                                            the printing and typesetting industry. Lorem has been the Lorem Ipsum is
+                                            simply</p>
+                                        <button class="on_goning_readmore_btn">Read More <img
+                                                class="on_goning_readmore_btn_arrow" src="/src/images/arrow_read.png"
+                                                alt=""></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- footer section -->
+        <footer class="footer_section">
+            <div class="container">
+                <div class="footer_social_grid">
+                    <div class="footer_logo">
+                        <img src="/src/images/facebook.png" alt="facebook">
+                    </div>
+                    <div class="footer_logo">
+                        <img src="/src/images/linkedin.png" alt="linkedin">
+                    </div>
+                    <div class="footer_logo">
+                        <img src="/src/images/youtube.png" alt="youtube">
+                    </div>
+                    <div class="footer_logo">
+                        <img src="/src/images/x.png" alt="x">
+                    </div>
+                    <div class="footer_logo">
+                        <img src="/src/images/insta.png" alt="instagram">
+                    </div>
+                </div>
+                <div>
+                    <ul class="footer_nav_links">
+                        <li><a href="">Home</a></li>
+                        <li><a href="">About us</a></li>
+                        <li><a href="">Event</a></li>
+                        <li><a href="">SERVICES</a></li>
+                        <li><a href="">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer_bottom_text">
+                    <p>© 2024 beyondfun.com.au. All rights reserved </p>
+                    <p class="hidden md:block">|</p>
+                    <div class="footer_bottom_text_links">
+                        <a href=""> Privacy Policy </a>
+                        <a href=""> Terms & Condition </a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <script>
+            const navLinks = document.querySelector('.nav-links')
+            function onToggleMenu(e) {
+                e.name = e.name === 'menu-outline' ? 'close-outline' : 'menu-outline'
+                navLinks.classList.toggle('top-[1px]')
+            }
+
+            $(document).ready(function () {
+                $('.js-example-basic-multiple').select2();
+            });
+
+            $(document).ready(function () {
+                // owl carousel
+                $("#serviceSlider").owlCarousel({
+                    slideBy: 1,
+                    items: 1,
+                    loop: true,
+                });
+                $("#onGoingSlider").owlCarousel({
+                    slideBy: 1,
+                    items: 2,
+                    loop: true,
+                    dots: false,
+                    nav: true,
+                    navText: [
+                        "<ion-icon name='chevron-back-outline' class='text-[#21285B] text-3xl bg-white rounded-full p-3'></ion-icon>",
+                        "<ion-icon name='chevron-forward-outline' class='text-[#21285B] text-3xl bg-white rounded-full p-3'></ion-icon>"
+                    ],
+                    responsive: {
+                        0: {
+                            items: 1,
+                        },
+                        768: {
+                            items: 2,
+                        },
+                    },
+                });
+            }); 
+
+            // dropzone script
+        Dropzone.options.myDropzone = {
+            url: "/fake/location",
+            autoProcessQueue: false,
+            paramName: "file",
+            clickable: "#dropBtn",
+            maxFilesize: 5, //in mb
+            addRemoveLinks: true,
+            acceptedFiles: '.pdf',
+            dictDefaultMessage: "",
+            init: function () {
+                this.on("sending", function (file, xhr, formData) {
+                    console.log("sending file");
+                });
+                this.on("success", function (file, responseText) {
+                    console.log('great success');
+                });
+                this.on("addedfile", function (file) {
+                    console.log('file added');
+                });
+            }
+        };
+        console.log(new Dropzone('#my-dropzone'));
+        </script>
+        <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+        <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+        <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+        <!-- owl links -->
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+        <script src="js/owl.carousel.min.js"></script>
+        <script src="js/jquery.mousewheel.js"></script>
+</body>
+
+</html>

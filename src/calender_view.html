@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dosis&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&display=swap" rel="stylesheet">
+    <!-- flowbite link -->
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css" rel="stylesheet" />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+    <!-- full calender -->
+    <script src='https://cdn.jsdelivr.net/npm/fullcalendar@6.1.17/index.global.min.js'></script>
+    <link href="./styles.css" rel="stylesheet">
+    <title>Event list page</title>
+    <script>
+
+        document.addEventListener('DOMContentLoaded', function() {
+          var calendarEl = document.getElementById('calendar');
+          var calendar = new FullCalendar.Calendar(calendarEl, {
+            initialView: 'dayGridMonth'
+          });
+          calendar.render();
+        });
+  
+      </script>
+</head>
+
+<body class="dosis-regular">
+    <!-- header section -->
+    <header class="bg_image_opacity_header bg-[url(/src/images/about_bg_img.png)]">
+        <div class="container">
+            <div class="page_header_space">
+                <!-- navbar section -->
+                <nav class="nav_style">
+                    <div class="nav_logo_div">
+                        <img class="max-w-[350px]" src="/src/images/logo.svg" alt="logo">
+                    </div>
+                    <div class="nav-links menu_div">
+                        <ul class="nav-links_list">
+                            <li>
+                                <a class="nav_link" href="#">Home</a>
+                            </li>
+                            <li>
+                                <a class="nav_link" href="#">About us</a>
+                            </li>
+                            <li>
+                                <a class="nav_link" href="#">Event</a>
+                            </li>
+                            <li>
+                                <a class="nav_link" href="#">SERVICES</a>
+                            </li>
+                            <li>
+                                <a class="nav_link" href="#">Contact</a>
+                            </li>
+                            <li>
+                                <a href=""><button class="login_btn">Login</button></a>
+                            </li>
+                        </ul>
+                    </div>
+                    <ion-icon onclick="onToggleMenu(this)" name="menu-outline" class="menu_icon"></ion-icon>
+                </nav>
+                <!-- hero section -->
+                <h1 class="page_title">Event</h1>
+                <img class="page_title_underline_img" src="/src/images/underline_blue.svg" alt="">
+            </div>
+        </div>
+    </header>
+
+    <!-- event list section -->
+    <div class="container">
+        <div class="md:pt-[82px] pt-5 md:pb-[145px] pb-5">
+            <div class="relative">
+                <div class="flex gap-5 items-center absolute top-2">
+                    <img class="w-[13px] h-5" src="/src/images/left_arrow.png" alt="">
+                    <p class="text-xl text-[#001054] font-semibold">List Page</p>
+                </div>
+                <h2 class="calender_page_title">Event Calendar</h2>
+            </div>
+            <div class="bg-[#F3F3F3] px-10 pt-1 mt-10 pb-[47px] rounded-md">
+              <div id="calendar" class=""></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- footer section -->
+    <footer class="footer_section">
+        <div class="container">
+            <div class="footer_social_grid">
+                <div class="footer_logo">
+                    <img src="/src/images/facebook.png" alt="facebook">
+                </div>
+                <div class="footer_logo">
+                    <img src="/src/images/linkedin.png" alt="linkedin">
+                </div>
+                <div class="footer_logo">
+                    <img src="/src/images/youtube.png" alt="youtube">
+                </div>
+                <div class="footer_logo">
+                    <img src="/src/images/x.png" alt="x">
+                </div>
+                <div class="footer_logo">
+                    <img src="/src/images/insta.png" alt="instagram">
+                </div>
+            </div>
+            <div>
+                <ul class="footer_nav_links">
+                    <li><a href="">Home</a></li>
+                    <li><a href="">About us</a></li>
+                    <li><a href="">Event</a></li>
+                    <li><a href="">SERVICES</a></li>
+                    <li><a href="">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer_bottom_text">
+                <p>© 2024 beyondfun.com.au. All rights reserved </p>
+                <p class="hidden md:block">|</p>
+                <div class="footer_bottom_text_links">
+                    <a href=""> Privacy Policy </a>
+                    <a href=""> Terms & Condition </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const navLinks = document.querySelector('.nav-links')
+        function onToggleMenu(e) {
+            e.name = e.name === 'menu-outline' ? 'close-outline' : 'menu-outline'
+            navLinks.classList.toggle('top-[1px]')
+        }
+
+        $(document).ready(function () {
+            $('.js-example-basic-multiple').select2();
+        });
+
+
+
+
+        document.addEventListener('DOMContentLoaded', function () {
+      const calendarEl = document.getElementById('calendar');
+      const calendar = new FullCalendar.Calendar(calendarEl, {
+        initialView: 'dayGridMonth',
+        initialDate: '2024-02-19',
+        headerToolbar: {
+          left: 'prev',
+          center: 'title',
+          right: 'next'
+        },
+        events: [
+          { title: 'Lorem Ipsum is simply is', start: '2024-02-15', extendedProps: { imageUrl: '/src/images/event_img.png' } },
+          { title: 'Lorem Ipsum is simply is', start: '2024-02-21', extendedProps: { imageUrl: '/src/images/event_img.png' } },
+          { title: 'Lorem Ipsum is simply is', start: '2024-02-21', extendedProps: { imageUrl: '/src/images/event_img.png' } },
+          { title: 'Lorem Ipsum is simply is', start: '2024-02-26', extendedProps: { imageUrl: '/src/images/event_img.png' } },
+          { title: 'Lorem Ipsum is simply is', start: '2024-02-29', extendedProps: { imageUrl: '/src/images/event_img.png' } }
+        ],
+        eventContent: function (arg) {
+          const img = document.createElement('img');
+          img.src = arg.event.extendedProps.imageUrl;
+
+          const text = document.createElement('span');
+          text.textContent = arg.event.title;
+
+          return { domNodes: [img, text] };
+        }
+      });
+
+      calendar.render();
+    });
+
+
+    </script>
+    <!-- flowbite link -->
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <!-- owl links -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/jquery.mousewheel.js"></script>
+</body>
+
+</html>

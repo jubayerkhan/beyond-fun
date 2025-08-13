@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dosis&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css" rel="stylesheet" />
+    <link href="./styles.css" rel="stylesheet">
+    <title>About us page</title>
+</head>
+
+<body class="bg_body dosis-regular">
+    <!-- header section -->
+    <header class="bg_image_opacity_header bg-[url(/src/images/about_bg_img.png)]">
+        <div class="container">
+            <div class="page_header_space">
+                <!-- navbar section -->
+                <nav class="nav_style">
+                    <div class="nav_logo_div">
+                        <img class="max-w-[350px]" src="/src/images/logo.svg" alt="logo">
+                    </div>
+                    <div class="nav-links menu_div">
+                        <ul class="nav-links_list">
+                            <li>
+                                <a class="nav_link" href="#">Home</a>
+                            </li>
+                            <li>
+                                <a class="nav_link" href="#">About us</a>
+                            </li>
+                            <li>
+                                <a class="nav_link" href="#">Event</a>
+                            </li>
+                            <li>
+                                <a class="nav_link" href="#">SERVICES</a>
+                            </li>
+                            <li>
+                                <a class="nav_link" href="#">Contact</a>
+                            </li>
+                            <li>
+                                <a href=""><button class="login_btn">Login</button></a>
+                            </li>
+                        </ul>
+                    </div>
+                    <ion-icon onclick="onToggleMenu(this)" name="menu-outline" class="menu_icon"></ion-icon>
+                </nav>
+                <!-- hero section -->
+                <h1 class="page_title">About Us</h1>
+                <img class="page_title_underline_img" src="/src/images/underline_white.svg" alt="">
+            </div>
+        </div>
+    </header>
+
+
+    <!-- EXPERIENCE section -->
+    <div class="experience_section">
+        <div class="container">
+            <!-- grid div -->
+            <div class="experience_grid">
+                <div class="experience_left_side">
+                    <img class="experience_left_img" src="/src/images/ex_img.jpg" alt="">
+                </div>
+                <div>
+                    <h6 class="experience_subtitle barlow-bold">EXPERIENCE</h6>
+                    <h2 class="experience_title"><span class="year_span">15 Years</span> of experience in this disability foundation.</h2>
+                    <p class="experience_text">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a.</p>
+                    <div class="experience_card_section">
+                        <!-- card 1 -->
+                        <div class="card1_bg">
+                            <h2 class="experience_card1_title">15+</h2>
+                            <p class="experience_card_text">Year Experience</p>
+                        </div>
+                        <!-- card 2 -->
+                        <div class="card2_bg">
+                            <h2 class="experience_card2_title">120+</h2>
+                            <p class="experience_card_text">Professional Team</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- WHY Choose Us section -->
+    <div class="why_choose_section">
+        <!-- container_section -->
+        <div class="container">
+            <img class="mx-auto" src="/src/images/why_choose_top_img.png" alt="">
+            <h6 class="experience_subtitle text-center barlow-bold">WHY Choose Us</h6>
+            <h2 class="why_choose_title">What You Are expect From Us</h2>
+            <p class="why_choose_text">How you transform your business as tech, consumer, habits industry dynamic change, Find out from those leading the charge.</p>
+            <!-- cards div -->
+            <div class="grid lg:grid-cols-4 sm:grid-cols-2 gap-[30px]">
+                <!-- card 1 -->
+                <div class="why_choose_card_bg">
+                    <img src="/src/images/chooice.png" alt="">
+                    <h3 class="why_choose_card_title barlow-bold">Choice And Control</h3>
+                    <p class="why_choose_card_text barlow-regular">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been </p>
+                </div>
+                <!-- card 2 -->
+                <div class="why_choose_card_bg">
+                    <img src="/src/images/multi.png" alt="">
+                    <h3 class="why_choose_card_title barlow-bold">Choice And Control</h3>
+                    <p class="why_choose_card_text barlow-regular">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been </p>
+                </div>
+                <!-- card 3 -->
+                <div class="why_choose_card_bg">
+                    <img src="/src/images/focus.png" alt="">
+                    <h3 class="why_choose_card_title barlow-bold">Choice And Control</h3>
+                    <p class="why_choose_card_text barlow-regular">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been </p>
+                </div>
+                <!-- card 4 -->
+                <div class="why_choose_card_bg">
+                    <img src="/src/images/growth.png" alt="">
+                    <h3 class="why_choose_card_title barlow-bold">Choice And Control</h3>
+                    <p class="why_choose_card_text barlow-regular">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- commit section -->
+    <div class="commit_section">
+        <div class="container">
+            <!-- grid div -->
+            <div class="experience_grid">
+                <div>
+                    <h3 class="commit_title"><span class="font-bold">We’re committed</span> to promoting the rights and priorities of people with disabilities.</h3>
+                    <p class="commit_text1">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a.</p>
+                    <p class="commit_text2">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley.</p>
+                </div>
+                <div class="commit_right_side">
+                    <img class="commit_right_img" src="/src/images/commit_img.png" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- EXPLORE SERVICES WITH US section -->
+    <div class="explore_section">
+        <!-- container_section -->
+        <div>
+            <img class="mx-auto" src="/src/images/why_choose_top_img.png" alt="">
+            <h6 class="experience_subtitle text-center barlow-bold">EXPLORE SERVICES WITH US</h6>
+            <h2 class="explore_title">Explore Our Beautiful
+                Event Memory</h2>
+            <!-- cards div -->
+            <div class="explore_img_div">
+                <img class="w-full" src="/src/images/explore_img_1.png" alt="">
+                <img class="w-full" src="/src/images/explore_img_2.png" alt="">
+                <img class="w-full" src="/src/images/explore_img_3.png" alt="">
+                <img class="w-full" src="/src/images/explore_img_4.png" alt="">
+            </div>
+        </div>
+    </div>
+
+
+    <!-- footer section -->
+    <footer class="footer_section">
+        <div class="container">
+            <div class="footer_social_grid">
+                <div class="footer_logo">
+                    <img src="/src/images/facebook.png" alt="facebook">
+                </div>
+                <div class="footer_logo">
+                    <img src="/src/images/linkedin.png" alt="linkedin">
+                </div>
+                <div class="footer_logo">
+                    <img src="/src/images/youtube.png" alt="youtube">
+                </div>
+                <div class="footer_logo">
+                    <img src="/src/images/x.png" alt="x">
+                </div>
+                <div class="footer_logo">
+                    <img src="/src/images/insta.png" alt="instagram">
+                </div>
+            </div>
+            <div>
+                <ul class="footer_nav_links">
+                    <li><a href="">Home</a></li>
+                    <li><a href="">About us</a></li>
+                    <li><a href="">Event</a></li>
+                    <li><a href="">SERVICES</a></li>
+                    <li><a href="">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer_bottom_text">
+                <p>© 2024 beyondfun.com.au. All rights reserved </p>
+                <p class="hidden md:block">|</p>
+                <div class="footer_bottom_text_links">
+                    <a href=""> Privacy Policy </a>
+                    <a href=""> Terms & Condition </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const navLinks = document.querySelector('.nav-links')
+        function onToggleMenu(e) {
+            e.name = e.name === 'menu-outline' ? 'close-outline' : 'menu-outline'
+            navLinks.classList.toggle('top-[1px]')
+        }
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+
+</html>

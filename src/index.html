@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dosis&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css" rel="stylesheet" />
+    <link href="./styles.css" rel="stylesheet">
+    <title>Home page</title>
+</head>
+
+<body class="bg_body dosis-regular">
+    <!-- header section -->
+    <header class="bg_image_opacity_header bg-[url(/src/images/bg_header.png)]">
+        <div class="container">
+            <div class="header_space">
+                <!-- navbar section -->
+                <nav class="nav_style">
+                    <div class="nav_logo_div">
+                        <img class="max-w-[350px]" src="/src/images/logo.svg" alt="logo">
+                    </div>
+                    <div class="nav-links menu_div">
+                        <ul class="nav-links_list">
+                            <li>
+                                <a class="nav_link" href="#">Home</a>
+                            </li>
+                            <li>
+                                <a class="nav_link" href="#">About us</a>
+                            </li>
+                            <li>
+                                <a class="nav_link" href="#">Event</a>
+                            </li>
+                            <li>
+                                <a class="nav_link" href="#">SERVICES</a>
+                            </li>
+                            <li>
+                                <a class="nav_link" href="#">Contact</a>
+                            </li>
+                            <li>
+                                <a href=""><button class="login_btn">Login</button></a>
+                            </li>
+                        </ul>
+                    </div>
+                    <ion-icon onclick="onToggleMenu(this)" name="menu-outline" class="menu_icon"></ion-icon>
+                </nav>
+                <!-- hero section -->
+                <div class="hero_sectioin">
+                    <img class="star_img" src="/src/images/XMLID_470_.svg" alt="">
+                    <div class="hero_left_side">
+                        <img class="aero_img_top" src="/src/images/XMLID_622_.svg" alt="">
+                        <div class="">
+                            <p class="hero_sub_title">Fast And Reliable Services</p>
+                            <h2 class="hero_title">Provide <span class="text_blue">support</span> <br> to <span
+                                    class="text_purple">disability</span></h2>
+                            <a href=""><button class="registration_btn">Registration Now</button></a>
+                        </div>
+                    </div>
+                    <img class="hero_right_side" src="/src/images/Group 14.png" alt="">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Our Services section -->
+    <div class="service_section">
+        <img class="right_arrow" src="/src/images/XMLID_622_right.svg" alt="">
+        <!-- container_section -->
+        <div class="container">
+            <div class="our_services">
+                <h1 class="our_service_title section_title">Our Services</h1>
+                <img class="title_underline_img" src="/src/images/Vector 5.svg" alt="">
+                <!-- card div -->
+                <div class="flex flex-col gap-[30px] md:flex-row">
+                    <!-- card 1 -->
+                    <div class="service_card">
+                        <img src="/src/images/Group.svg" alt="">
+                        <h3 class="service_card_title">Social And Community <br>
+                            Participation</h3>
+                        <p class="card_text">Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+                            Lorem has been the industry's standard dummy</p>
+                        <a href="">
+                            <div class="read_more_div">
+                                <p>Read More</p>
+                                <img src="/src/images/arrow_right_icon.png" alt="">
+                            </div>
+                        </a>
+                        <img class="bottom_card_img" src="/src/images/Vector 6.svg" alt="">
+                    </div>
+                    <!-- card 2 -->
+                    <div class="service_card">
+                        <img src="/src/images/Group (1).svg" alt="">
+                        <h3 class="service_card_title">Improved Daily <br>
+                            Living Skill</h3>
+                        <p class="card_text">Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+                            Lorem has been the industry's standard dummy</p>
+                        <a href="">
+                            <div class="read_more_div">
+                                <p>Read More</p>
+                                <img src="/src/images/arrow_right_icon.png" alt="">
+                            </div>
+                        </a>
+                        <img class="bottom_card_img" src="/src/images/Vector 6.svg" alt="">
+                    </div>
+                    <!-- card 1 -->
+                    <div class="service_card">
+                        <img src="/src/images/Group (2).svg" alt="">
+                        <h3 class="service_card_title">COMMUNITY aND <br>
+                            sOCIAL aCTIVITY</h3>
+                        <p class="card_text">Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+                            Lorem has been the industry's standard dummy</p>
+                        <a href="">
+                            <div class="read_more_div">
+                                <p>Read More</p>
+                                <img src="/src/images/arrow_right_icon.png" alt="">
+                            </div>
+                        </a>
+                        <img class="bottom_card_img" src="/src/images/Vector 6.svg" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- WHY JOIN EXHIBIT section -->
+    <div class="join_section">
+        <div class="container">
+            <!-- grid div -->
+            <div class="join_grid">
+                <div class="join_left_side">
+                    <img src="/src/images/XMLID_232_.png" alt="">
+                    <h5 class="barlow-bold join_subtitle">WHY JOIN EXHIBIT</h5>
+                    <h2 class="join_title">Why you should
+                        Join Event</h2>
+                    <img src="/src/images/Vector 5.svg" alt="">
+                    <p class="barlow-regular join_section_text">How you transform your business as tech, consumer,
+                        habits industry dynamic change, Find out from those leading the charge.</p>
+                    <a href=""><button class="join_btn">Join Now</button></a>
+                </div>
+                <!-- card section -->
+                <!-- grid grid-cols-12 gap-[30px] -->
+                <div class="join_right_side">
+                    <div class="card_grid">
+                        <!-- card 1 -->
+                        <div class="join_card">
+                            <img src="/src/images/networking.png" alt="">
+                            <h3 class="barlow-bold join_card_title">Networking</h3>
+                            <p class="card_text">Lorem Ipsum is simply dummy text of the printing and typesetting
+                                industry.
+                                Lorem has been the industry's standard dummy</p>
+                            <img class="bottom_card_img" src="/src/images/Vector 9.png" alt="">
+                        </div>
+                        <!-- card 2 -->
+                        <div class="join_card">
+                            <img src="/src/images/people.png" alt="">
+                            <h3 class="barlow-bold join_card_title">New People</h3>
+                            <p class="card_text">Lorem Ipsum is simply dummy text of the printing and typesetting
+                                industry.
+                                Lorem has been the industry's standard dummy</p>
+                            <img class="bottom_card_img" src="/src/images/Vector 9.png" alt="">
+                        </div>
+                        <!-- card 3 -->
+                        <div class="join_card">
+                            <img src="/src/images/speaker.png" alt="">
+                            <h3 class="barlow-bold join_card_title">Great Speakers</h3>
+                            <p class="card_text">Lorem Ipsum is simply dummy text of the printing and typesetting
+                                industry.
+                                Lorem has been the industry's standard dummy</p>
+                            <img class="bottom_card_img" src="/src/images/Vector 9.png" alt="">
+                        </div>
+                        <!-- card 4 -->
+                        <div class="join_card">
+                            <img src="/src/images/fun.png" alt="">
+                            <h3 class="barlow-bold join_card_title">Have Fun</h3>
+                            <p class="card_text">Lorem Ipsum is simply dummy text of the printing and typesetting
+                                industry.
+                                Lorem has been the industry's standard dummy</p>
+                            <img class="bottom_card_img" src="/src/images/Vector 9.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Know About Us section -->
+    <div class="about_us_section">
+        <div class="about_us_top_img">
+            <img class="" src="/src/images/XMLID_52_.png" alt="">
+        </div>
+        <div class="container">
+            <div class="about_us_grid">
+                <img class="about_us_left_side" src="/src/images/know_about_img.svg" alt="">
+                <div class="about_us_right_side">
+                    <h5 class="about_us_subtitle barlow-bold">Know About Us</h5>
+                    <h2 class="section_title">Looking For Event In Your Area?</h2>
+                    <img class="about_title_underline_img" src="/src/images/Vector 5.svg" alt="">
+                    <p class="barlow-regular join_section_text">Lorem Ipsum is simply dummy text of the printing and
+                        typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the
+                        1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen
+                        book.</p>
+                    <p class="about_us_text">A Range Of Programs And Supports In The
+                        Disability And Carer Including:</p>
+                    <ul>
+                        <li>NDIS And Bushfire And Emergency Support</li>
+                        <li>Compliance And Enforcement Actions</li>
+                        <li>Becoming A Registered Provider Today</li>
+                    </ul>
+                    <div class="about_us_btn_div">
+                        <a href="">
+                            <div class="phone_no_div">
+                                <img src="/src/images/phone_img.svg" alt="">
+                                <p class="phone_no">(415) 555-9876 44</p>
+                            </div>
+                        </a>
+                        <a href=""><button class="about_us_btn">More About Us</button></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Event section -->
+    <div class="event_section">
+        <div class="container">
+            <h3 class="barlow-bold event_subtitle">Upcoming</h3>
+            <h1 class="our_service_title section_title">Popular Event</h1>
+            <img class="event_title_underline_img" src="/src/images/Vector 5.svg" alt="">
+
+
+            <!-- tab nav section -->
+
+            <div class="">
+                <ul class="event_nav" id="event-tab" data-tabs-toggle="#event-tab-content" role="tablist">
+                    <li class="me-2" role="presentation">
+                        <button class="event_nav_li" id="profile-tab" data-tabs-target="#profile" type="button"
+                            role="tab" aria-controls="profile" aria-selected="false">All</button>
+                    </li>
+                    <li class="me-2" role="presentation">
+                        <button class="event_nav_li" id="dashboard-tab" data-tabs-target="#dashboard" type="button"
+                            role="tab" aria-controls="dashboard" aria-selected="false">Social And Community
+                            Participation</button>
+                    </li>
+                    <li class="me-2" role="presentation">
+                        <button class="event_nav_li" id="settings-tab" data-tabs-target="#settings" type="button"
+                            role="tab" aria-controls="settings" aria-selected="false">Improved Daily Living
+                            Skill</button>
+                    </li>
+                    <li role="presentation">
+                        <button class="event_nav_li" id="contacts-tab" data-tabs-target="#contacts" type="button"
+                            role="tab" aria-controls="contacts" aria-selected="false">Community And Social
+                            Activity</button>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- tab div section -->
+            <div id="event-tab-content">
+                <!-- div 1 -->
+                <div class="hidden" id="profile" role="tabpanel" aria-labelledby="profile-tab">
+                    <div class="event_card_grid">
+                        <!-- card 1 -->
+                        <div class="event_card">
+                            <img src="/src/images/enent_card_kid.png" alt="">
+                            <button class="img_btn">Movie</button>
+                            <div class="event_card_text_div">
+                                <div class="date_location_div">
+                                    <div class="time_div">
+                                        <img src="/src/images/calender.png" alt="">
+                                        <p class="time_text">March 02, 2024</p>
+                                    </div>
+                                    <div class="time_div">
+                                        <img src="/src/images/locatioin.svg" alt="">
+                                        <p class="time_text">Sidney</p>
+                                    </div>
+                                </div>
+                                <h4 class="event_card_title">Lorem Ipsum is simply dummy text of the
+                                    printing and typesetting.</h4>
+                                <div class="read_more_div">
+                                    <p>Continue</p>
+                                    <img src="/src/images/arrow_right_icon.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <!-- card 2 -->
+                        <div class="event_card">
+                            <img src="/src/images/enent_card_kid.png" alt="">
+                            <button class="img_btn_blue">Arts & Craft</button>
+                            <div class="event_card_text_div">
+                                <div class="date_location_div">
+                                    <div class="time_div">
+                                        <img src="/src/images/calender.png" alt="">
+                                        <p class="time_text">March 02, 2024</p>
+                                    </div>
+                                    <div class="time_div">
+                                        <img src="/src/images/locatioin.svg" alt="">
+                                        <p class="time_text">Sidney</p>
+                                    </div>
+                                </div>
+                                <h4 class="event_card_title">Lorem Ipsum is simply dummy text of the
+                                    printing and typesetting.</h4>
+                                <div class="read_more_div">
+                                    <p>Continue</p>
+                                    <img src="/src/images/arrow_right_icon.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <!-- card 3 -->
+                        <div class="event_card">
+                            <img src="/src/images/enent_card_kid.png" alt="">
+                            <button class="img_btn">Life Skills</button>
+                            <div class="event_card_text_div">
+                                <div class="date_location_div">
+                                    <div class="time_div">
+                                        <img src="/src/images/calender.png" alt="">
+                                        <p class="time_text">March 02, 2024</p>
+                                    </div>
+                                    <div class="time_div">
+                                        <img src="/src/images/locatioin.svg" alt="">
+                                        <p class="time_text">Sidney</p>
+                                    </div>
+                                </div>
+                                <h4 class="event_card_title">Lorem Ipsum is simply dummy text of the
+                                    printing and typesetting.</h4>
+                                <div class="read_more_div">
+                                    <p>Continue</p>
+                                    <img src="/src/images/arrow_right_icon.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <!-- card 4 -->
+                        <div class="event_card">
+                            <img src="/src/images/enent_card_kid.png" alt="">
+                            <button class="img_btn">Movie</button>
+                            <div class="event_card_text_div">
+                                <div class="date_location_div">
+                                    <div class="time_div">
+                                        <img src="/src/images/calender.png" alt="">
+                                        <p class="time_text">March 02, 2024</p>
+                                    </div>
+                                    <div class="time_div">
+                                        <img src="/src/images/locatioin.svg" alt="">
+                                        <p class="time_text">Sidney</p>
+                                    </div>
+                                </div>
+                                <h4 class="event_card_title">Lorem Ipsum is simply dummy text of the
+                                    printing and typesetting.</h4>
+                                <div class="read_more_div">
+                                    <p>Continue</p>
+                                    <img src="/src/images/arrow_right_icon.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <!-- card 5 -->
+                        <div class="event_card">
+                            <img src="/src/images/enent_card_kid.png" alt="">
+                            <button class="img_btn_blue">Arts & Craft</button>
+                            <div class="event_card_text_div">
+                                <div class="date_location_div">
+                                    <div class="time_div">
+                                        <img src="/src/images/calender.png" alt="">
+                                        <p class="time_text">March 02, 2024</p>
+                                    </div>
+                                    <div class="time_div">
+                                        <img src="/src/images/locatioin.svg" alt="">
+                                        <p class="time_text">Sidney</p>
+                                    </div>
+                                </div>
+                                <h4 class="event_card_title">Lorem Ipsum is simply dummy text of the
+                                    printing and typesetting.</h4>
+                                <div class="read_more_div">
+                                    <p>Continue</p>
+                                    <img src="/src/images/arrow_right_icon.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <!-- card 6 -->
+                        <div class="event_card">
+                            <img src="/src/images/enent_card_kid.png" alt="">
+                            <button class="img_btn">Life Skills</button>
+                            <div class="event_card_text_div">
+                                <div class="date_location_div">
+                                    <div class="time_div">
+                                        <img src="/src/images/calender.png" alt="">
+                                        <p class="time_text">March 02, 2024</p>
+                                    </div>
+                                    <div class="time_div">
+                                        <img src="/src/images/locatioin.svg" alt="">
+                                        <p class="time_text">Sidney</p>
+                                    </div>
+                                </div>
+                                <h4 class="event_card_title">Lorem Ipsum is simply dummy text of the
+                                    printing and typesetting.</h4>
+                                <div class="read_more_div">
+                                    <p>Continue</p>
+                                    <img src="/src/images/arrow_right_icon.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- div 2 -->
+                <div class="hidden" id="dashboard" role="tabpanel" aria-labelledby="dashboard-tab">
+                    <div class="event_card_grid">
+                        <!-- card 1 -->
+                        <div class="event_card">
+                            <img src="/src/images/enent_card_kid.png" alt="">
+                            <button class="img_btn">Movie</button>
+                            <div class="event_card_text_div">
+                                <div class="date_location_div">
+                                    <div class="time_div">
+                                        <img src="/src/images/calender.png" alt="">
+                                        <p class="time_text">March 02, 2024</p>
+                                    </div>
+                                    <div class="time_div">
+                                        <img src="/src/images/locatioin.svg" alt="">
+                                        <p class="time_text">Sidney</p>
+                                    </div>
+                                </div>
+                                <h4 class="event_card_title">Lorem Ipsum is simply dummy text of the
+                                    printing and typesetting.</h4>
+                                <div class="read_more_div">
+                                    <p>Continue</p>
+                                    <img src="/src/images/arrow_right_icon.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <!-- card 2 -->
+                        <div class="event_card">
+                            <img src="/src/images/enent_card_kid.png" alt="">
+                            <button class="img_btn_blue">Arts & Craft</button>
+                            <div class="event_card_text_div">
+                                <div class="date_location_div">
+                                    <div class="time_div">
+                                        <img src="/src/images/calender.png" alt="">
+                                        <p class="time_text">March 02, 2024</p>
+                                    </div>
+                                    <div class="time_div">
+                                        <img src="/src/images/locatioin.svg" alt="">
+                                        <p class="time_text">Sidney</p>
+                                    </div>
+                                </div>
+                                <h4 class="event_card_title">Lorem Ipsum is simply dummy text of the
+                                    printing and typesetting.</h4>
+                                <div class="read_more_div">
+                                    <p>Continue</p>
+                                    <img src="/src/images/arrow_right_icon.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <!-- card 3 -->
+                        <div class="event_card">
+                            <img src="/src/images/enent_card_kid.png" alt="">
+                            <button class="img_btn">Life Skills</button>
+                            <div class="event_card_text_div">
+                                <div class="date_location_div">
+                                    <div class="time_div">
+                                        <img src="/src/images/calender.png" alt="">
+                                        <p class="time_text">March 02, 2024</p>
+                                    </div>
+                                    <div class="time_div">
+                                        <img src="/src/images/locatioin.svg" alt="">
+                                        <p class="time_text">Sidney</p>
+                                    </div>
+                                </div>
+                                <h4 class="event_card_title">Lorem Ipsum is simply dummy text of the
+                                    printing and typesetting.</h4>
+                                <div class="read_more_div">
+                                    <p>Continue</p>
+                                    <img src="/src/images/arrow_right_icon.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- div 3 -->
+                <div class="hidden" id="settings" role="tabpanel" aria-labelledby="settings-tab">
+                    <div class="event_card_grid">
+                        <!-- card 1 -->
+                        <div class="event_card">
+                            <img src="/src/images/enent_card_kid.png" alt="">
+                            <button class="img_btn">Movie</button>
+                            <div class="event_card_text_div">
+                                <div class="date_location_div">
+                                    <div class="time_div">
+                                        <img src="/src/images/calender.png" alt="">
+                                        <p class="time_text">March 02, 2024</p>
+                                    </div>
+                                    <div class="time_div">
+                                        <img src="/src/images/locatioin.svg" alt="">
+                                        <p class="time_text">Sidney</p>
+                                    </div>
+                                </div>
+                                <h4 class="event_card_title">Lorem Ipsum is simply dummy text of the
+                                    printing and typesetting.</h4>
+                                <div class="read_more_div">
+                                    <p>Continue</p>
+                                    <img src="/src/images/arrow_right_icon.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <!-- card 2 -->
+                        <div class="event_card">
+                            <img src="/src/images/enent_card_kid.png" alt="">
+                            <button class="img_btn_blue">Arts & Craft</button>
+                            <div class="event_card_text_div">
+                                <div class="date_location_div">
+                                    <div class="time_div">
+                                        <img src="/src/images/calender.png" alt="">
+                                        <p class="time_text">March 02, 2024</p>
+                                    </div>
+                                    <div class="time_div">
+                                        <img src="/src/images/locatioin.svg" alt="">
+                                        <p class="time_text">Sidney</p>
+                                    </div>
+                                </div>
+                                <h4 class="event_card_title">Lorem Ipsum is simply dummy text of the
+                                    printing and typesetting.</h4>
+                                <div class="read_more_div">
+                                    <p>Continue</p>
+                                    <img src="/src/images/arrow_right_icon.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- div 4 -->
+                <div class="hidden" id="contacts" role="tabpanel" aria-labelledby="contacts-tab">
+                    <div class="event_card_grid">
+                        <!-- card 1 -->
+                        <div class="event_card">
+                            <img src="/src/images/enent_card_kid.png" alt="">
+                            <button class="img_btn">Movie</button>
+                            <div class="event_card_text_div">
+                                <div class="date_location_div">
+                                    <div class="time_div">
+                                        <img src="/src/images/calender.png" alt="">
+                                        <p class="time_text">March 02, 2024</p>
+                                    </div>
+                                    <div class="time_div">
+                                        <img src="/src/images/locatioin.svg" alt="">
+                                        <p class="time_text">Sidney</p>
+                                    </div>
+                                </div>
+                                <h4 class="event_card_title">Lorem Ipsum is simply dummy text of the
+                                    printing and typesetting.</h4>
+                                <div class="read_more_div">
+                                    <p>Continue</p>
+                                    <img src="/src/images/arrow_right_icon.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <!-- card 2 -->
+                        <div class="event_card">
+                            <img src="/src/images/enent_card_kid.png" alt="">
+                            <button class="img_btn_blue">Arts & Craft</button>
+                            <div class="event_card_text_div">
+                                <div class="date_location_div">
+                                    <div class="time_div">
+                                        <img src="/src/images/calender.png" alt="">
+                                        <p class="time_text">March 02, 2024</p>
+                                    </div>
+                                    <div class="time_div">
+                                        <img src="/src/images/locatioin.svg" alt="">
+                                        <p class="time_text">Sidney</p>
+                                    </div>
+                                </div>
+                                <h4 class="event_card_title">Lorem Ipsum is simply dummy text of the
+                                    printing and typesetting.</h4>
+                                <div class="read_more_div">
+                                    <p>Continue</p>
+                                    <img src="/src/images/arrow_right_icon.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <!-- card 3 -->
+                        <div class="event_card">
+                            <img src="/src/images/enent_card_kid.png" alt="">
+                            <button class="img_btn">Life Skills</button>
+                            <div class="event_card_text_div">
+                                <div class="date_location_div">
+                                    <div class="time_div">
+                                        <img src="/src/images/calender.png" alt="">
+                                        <p class="time_text">March 02, 2024</p>
+                                    </div>
+                                    <div class="time_div">
+                                        <img src="/src/images/locatioin.svg" alt="">
+                                        <p class="time_text">Sidney</p>
+                                    </div>
+                                </div>
+                                <h4 class="event_card_title">Lorem Ipsum is simply dummy text of the
+                                    printing and typesetting.</h4>
+                                <div class="read_more_div">
+                                    <p>Continue</p>
+                                    <img src="/src/images/arrow_right_icon.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <!-- card 4 -->
+                        <div class="event_card">
+                            <img src="/src/images/enent_card_kid.png" alt="">
+                            <button class="img_btn">Life Skills</button>
+                            <div class="event_card_text_div">
+                                <div class="date_location_div">
+                                    <div class="time_div">
+                                        <img src="/src/images/calender.png" alt="">
+                                        <p class="time_text">March 02, 2024</p>
+                                    </div>
+                                    <div class="time_div">
+                                        <img src="/src/images/locatioin.svg" alt="">
+                                        <p class="time_text">Sidney</p>
+                                    </div>
+                                </div>
+                                <h4 class="event_card_title">Lorem Ipsum is simply dummy text of the
+                                    printing and typesetting.</h4>
+                                <div class="read_more_div">
+                                    <p>Continue</p>
+                                    <img src="/src/images/arrow_right_icon.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- footer section -->
+        <footer class="footer_section">
+            <div class="container">
+                <div class="footer_social_grid">
+                    <div class="footer_logo">
+                        <img src="/src/images/facebook.png" alt="facebook">
+                    </div>
+                    <div class="footer_logo">
+                        <img src="/src/images/linkedin.png" alt="linkedin">
+                    </div>
+                    <div class="footer_logo">
+                        <img src="/src/images/youtube.png" alt="youtube">
+                    </div>
+                    <div class="footer_logo">
+                        <img src="/src/images/x.png" alt="x">
+                    </div>
+                    <div class="footer_logo">
+                        <img src="/src/images/insta.png" alt="instagram">
+                    </div>
+                </div>
+                <div>
+                    <ul class="footer_nav_links">
+                        <li><a href="">Home</a></li>
+                        <li><a href="">About us</a></li>
+                        <li><a href="">Event</a></li>
+                        <li><a href="">SERVICES</a></li>
+                        <li><a href="">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer_bottom_text">
+                    <p>© 2024 beyondfun.com.au. All rights reserved </p>
+                    <p class="hidden md:block">|</p>
+                    <div class="footer_bottom_text_links">
+                        <a href=""> Privacy Policy </a>
+                        <a href=""> Terms & Condition </a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <script>
+            const navLinks = document.querySelector('.nav-links')
+            function onToggleMenu(e) {
+                e.name = e.name === 'menu-outline' ? 'close-outline' : 'menu-outline'
+                navLinks.classList.toggle('top-[1px]')
+            }
+        </script>
+        <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+        <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+        <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+
+</html>

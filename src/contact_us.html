@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dosis&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css" rel="stylesheet" />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+    <!-- dropzone -->
+    <script src="https://unpkg.com/dropzone@5/dist/min/dropzone.min.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/dropzone@5/dist/min/dropzone.min.css" type="text/css" />
+    <link href="./styles.css" rel="stylesheet">
+    <title>Contact us page</title>
+</head>
+
+<body class="bg_body dosis-regular">
+    <!-- header section -->
+    <header class="bg_image_opacity_header bg-[url(/src/images/about_bg_img.png)]">
+        <div class="container">
+            <div class="page_header_space">
+                <!-- navbar section -->
+                <nav class="nav_style">
+                    <div class="nav_logo_div">
+                        <img class="max-w-[350px]" src="/src/images/logo.svg" alt="logo">
+                    </div>
+                    <div class="nav-links menu_div">
+                        <ul class="nav-links_list">
+                            <li>
+                                <a class="nav_link" href="#">Home</a>
+                            </li>
+                            <li>
+                                <a class="nav_link" href="#">About us</a>
+                            </li>
+                            <li>
+                                <a class="nav_link" href="#">Event</a>
+                            </li>
+                            <li>
+                                <a class="nav_link" href="#">SERVICES</a>
+                            </li>
+                            <li>
+                                <a class="nav_link" href="#">Contact</a>
+                            </li>
+                            <li>
+                                <a href=""><button class="login_btn">Login</button></a>
+                            </li>
+                        </ul>
+                    </div>
+                    <ion-icon onclick="onToggleMenu(this)" name="menu-outline" class="menu_icon"></ion-icon>
+                </nav>
+                <!-- hero section -->
+                <h1 class="page_title">Get in Touch</h1>
+                <img class="page_title_underline_img" src="/src/images/underline_blue.svg" alt="">
+            </div>
+        </div>
+    </header>
+
+
+    <!-- text section -->
+    <div class="container">
+        <div class="contact_text">
+            <p class="mb-2">
+                Embark on a journey of joy and growth with Beyond Fun! Our dynamic programs cater to diverse needs,
+                offering everything from full-day immersive experiences to specialized sessions such as Computer Skill
+                Development, Arts & Crafts, Cooking Classes, Daily Living Lifeskill Training and more. As a registered
+                NDIS provider, we ensure the highest standards of care, blending fun and learning seamlessly.
+            </p>
+            <p class="mb-2">
+                Beyond Fun, nestled in the heart of Casula, NSW, extends its services to the surrounding regions,
+                providing a dedicated space where individuals with disabilities can thrive. We're not just an activity
+                centre; we're a community committed to creating meaningful experiences.
+            </p>
+            <p>Curious to explore the possibilities? Contact us today and open the door to a world of joy, growth, and a
+                supportive community!”</p>
+        </div>
+    </div>
+
+    <!-- form section -->
+    <div class="container">
+        <form class="contact_form bg-[#ECF0FB] rounded-[8px]" action="">
+            <h4 class="form_title">Enquire Now</h4>
+            <div class="form_grid">
+                <input type="text" placeholder="First Name" class="grid_inputs">
+                <input type="text" placeholder="Last Name" class="grid_inputs">
+                <input type="text" placeholder="Email Address" class="grid_inputs">
+                <input type="text" placeholder="Phone Number" class="grid_inputs">
+            </div>
+            <select id="multiple_options" class="js-example-basic-multiple h-[62px]" style="width: 100%;"
+                name="states[]" multiple="multiple">
+                <option value="AL">Computer Skill</option>
+                <option value="AL">Art & Crafts</option>
+                <option value="AL">Life Skill</option>
+            </select>
+            <textarea name="message" id="message" placeholder="Message" class="form_text_area"></textarea>
+            <h4 class="form_pdf_title">Upload Your NDIS Plan (pdf)</h4>
+            <div class="form_pdf_file_div">
+                <label for="pdf">
+                    <div class="form_pdf_img_div">
+                        <img src="/src/images/pdf-icon.png" alt="">
+                    </div>
+                </label>
+                <div>
+                    
+                </div>
+                <!-- dropzone file -->
+                <button id="dropBtn" type="button" class="text-xl text-[#093B78] border-1 border-[#093B78] bg-[#DEE7F3] font-bold px-24 py-3 rounded-[10px]">Upload</button>
+
+                <div class="dropzone bg-[#DEE7F3]" id="myDropzone">
+                    
+                </div>
+            </div>
+            <div class="center_align">
+                <button class="form_submit_btn">Submit</button>
+            </div>
+        </form>
+    </div>
+
+    <!-- location section -->
+    <div class="container">
+        <div class="location_section">
+            <h3 class="location_title">Our Locations</h3>
+            <div class="location_grid_div">
+                <!-- card 1 -->
+                <div class="location_card">
+                    <h3 class="location_card_title">Sydney</h3>
+                    <h5 class="location_card_subtitle">Ready for Fun ?</h5>
+                    <div class="location_card_contact_div">
+                        <img src="/src/images/location.svg" alt="">
+                        <p class="location_card_contact_data">3/605 Hume Highway, Casula NSW
+                            2170 ,
+                            Australia.</p>
+                    </div>
+                    <div class="location_card_contact_div">
+                        <img src="/src/images/phone_blue_bg.svg" alt="">
+                        <p class="location_card_contact_data">02 72333156</p>
+                    </div>
+                    <div class="location_card_contact_div3">
+                        <img src="/src/images/message.svg" alt="">
+                        <p class="location_card_contact_data">hello@beyondfun.com.au</p>
+                    </div>
+
+                    <img class="bottom_card_img" src="/src/images/Vector 6.svg" alt="">
+                </div>
+                <iframe class="contact_map" src="https://www.google.com/maps/embed?pb
+    =!1m18!1m12!1m3!1d4291.745453141256!2d
+    77.39914006293347!3d28.504393188935435!
+    2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1
+    !3m3!1m2!1s0x390ce626851f7009%3A0x62118
+    5133cfd1ad1!2sGeeksforGeeks%20%7C%20
+    Coding%20Classes%20%7C%20Noida!5e0!3m2!1
+    sen!2sin!4v1725395799894!5m2!1sen!2sin" width="600" height="450" style="border: 0" allowfullscreen=""
+                    loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- footer section -->
+    <footer class="footer_section">
+        <div class="container">
+            <div class="footer_social_grid">
+                <div class="footer_logo">
+                    <img src="/src/images/facebook.png" alt="facebook">
+                </div>
+                <div class="footer_logo">
+                    <img src="/src/images/linkedin.png" alt="linkedin">
+                </div>
+                <div class="footer_logo">
+                    <img src="/src/images/youtube.png" alt="youtube">
+                </div>
+                <div class="footer_logo">
+                    <img src="/src/images/x.png" alt="x">
+                </div>
+                <div class="footer_logo">
+                    <img src="/src/images/insta.png" alt="instagram">
+                </div>
+            </div>
+            <div>
+                <ul class="footer_nav_links">
+                    <li><a href="">Home</a></li>
+                    <li><a href="">About us</a></li>
+                    <li><a href="">Event</a></li>
+                    <li><a href="">SERVICES</a></li>
+                    <li><a href="">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer_bottom_text">
+                <p>© 2024 beyondfun.com.au. All rights reserved </p>
+                <p class="hidden md:block">|</p>
+                <div class="footer_bottom_text_links">
+                    <a href=""> Privacy Policy </a>
+                    <a href=""> Terms & Condition </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const navLinks = document.querySelector('.nav-links')
+        function onToggleMenu(e) {
+            e.name = e.name === 'menu-outline' ? 'close-outline' : 'menu-outline'
+            navLinks.classList.toggle('top-[1px]')
+        }
+
+        $(document).ready(function () {
+            $('.js-example-basic-multiple').select2({
+                multiple: true
+
+            });
+        });
+
+        // dropzone script
+        Dropzone.options.myDropzone = {
+            url: "/fake/location",
+            autoProcessQueue: false,
+            paramName: "file",
+            clickable: "#dropBtn",
+            maxFilesize: 5, //in mb
+            addRemoveLinks: true,
+            acceptedFiles: '.pdf',
+            dictDefaultMessage: "",
+            init: function () {
+                this.on("sending", function (file, xhr, formData) {
+                    console.log("sending file");
+                });
+                this.on("success", function (file, responseText) {
+                    console.log('great success');
+                });
+                this.on("addedfile", function (file) {
+                    console.log('file added');
+                });
+            }
+        };
+        console.log(new Dropzone('#my-dropzone'));
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+
+</html>

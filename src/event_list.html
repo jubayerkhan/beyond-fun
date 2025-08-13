@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dosis&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&display=swap" rel="stylesheet">
+    <!-- flowbite link -->
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css" rel="stylesheet" />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+    <!-- owl carousel -->
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.default.css">
+    <link href="./styles.css" rel="stylesheet">
+    <title>Event list page</title>
+</head>
+
+<body class="bg_event_body dosis-regular">
+    <!-- header section -->
+    <header class="bg_image_opacity_header bg-[url(/src/images/about_bg_img.png)]">
+        <div class="container">
+            <div class="page_header_space">
+                <!-- navbar section -->
+                <nav class="nav_style">
+                    <div class="nav_logo_div">
+                        <img class="max-w-[350px]" src="/src/images/logo.svg" alt="logo">
+                    </div>
+                    <div class="nav-links menu_div">
+                        <ul class="nav-links_list">
+                            <li>
+                                <a class="nav_link" href="#">Home</a>
+                            </li>
+                            <li>
+                                <a class="nav_link" href="#">About us</a>
+                            </li>
+                            <li>
+                                <a class="nav_link" href="#">Event</a>
+                            </li>
+                            <li>
+                                <a class="nav_link" href="#">SERVICES</a>
+                            </li>
+                            <li>
+                                <a class="nav_link" href="#">Contact</a>
+                            </li>
+                            <li>
+                                <a href=""><button class="login_btn">Login</button></a>
+                            </li>
+                        </ul>
+                    </div>
+                    <ion-icon onclick="onToggleMenu(this)" name="menu-outline" class="menu_icon"></ion-icon>
+                </nav>
+                <!-- hero section -->
+                <h1 class="page_title">Event</h1>
+                <img class="page_title_underline_img" src="/src/images/underline_blue.svg" alt="">
+            </div>
+        </div>
+    </header>
+
+    <!-- event list section -->
+    <div class="container">
+        <div class="md:pt-[82px] pt-5 md:pb-[145px] pb-5">
+            <!-- event nav section -->
+            <div class="event_navbar">
+                <div class="lg:w-[900px] relative col-span-8 mb-3 lg:mb-0">
+                    <input type="text"
+                        class="event_search_input max-w-[920px] w-full border-1 border-[#C1C1C1] rounded-md placeholder-[#1F1F1F] h-[50px]"
+                        placeholder="Find Event">
+                    <img class="absolute right-2.5 top-3" src="/src/images/search.png" alt="">
+                </div>
+                <div class="flex sm:flex-row flex-col items-center gap-5">
+                    <button
+                        class="text-white w-full sm:w-auto text-lg py-[11px] md:px-[50px] px-5 font-bold bg-[#017FFF] rounded-md">Past Event
+                    </button>
+                    
+                    <div class="flex justify-start gap-5">
+                        <button
+                        class="border-1 border-[#017FFF] w-full sm:w-auto md:px-[28px] px-2 py-[10px] flex items-center gap-2 rounded-md text-lg text-[#017FFF] font-bold justify-center">
+                        <img src="/src/images/calenderBlue.png" alt=""> Calendar View </button>
+                        <img class="border-1 border-[#017FFF] p-3 rounded-md" src="/src/images/rectangle.png" alt="">
+                        <img class="border-1 border-[#017FFF] p-3 rounded-md" src="/src/images/square.png" alt="">
+                    </div>
+                </div>
+            </div>
+            <!-- event list grid section -->
+            <div class="sm:grid grid-cols-12 gap-[30px]">
+                <!-- left div -->
+                <div class="lg:col-span-3 col-span-5 rounded-md pb-[37px]">
+                    <div class="bg-white pb-[37px] pt-[15px] px-[19px] rounded-md">
+                        <div class="bg-[#017FFF] rounded-md">
+                            <h3 class="text-white font-bold text-2xl pl-[18px] py-3">Filter</h3>
+                        </div>
+                        <div class="w-full mx-auto">
+                            <!-- collapsible section -->
+                            <!-- Social And Community Participation section -->
+                            <div class="social_filter_checkbox_section">
+                                <div id="accordion-flush4" data-accordion="collapse"
+                                    data-active-classes="bg-white dark:bg-white text-[#001054]"
+                                    data-inactive-classes="text-[#001054]">
+                                    <h2 id="accordion-flush-heading-4">
+                                        <button type="button"
+                                            class="flex items-center justify-between w-full py-5 font-medium rtl:text-right text-[#001054] gap-3 px-3 text-lg text-start"
+                                            data-accordion-target="#accordion-flush-body-4" aria-expanded="true"
+                                            aria-controls="accordion-flush-body-4">
+                                            <span class="collapse_title">Location</span>
+                                            <svg data-accordion-icon class="w-3 h-3 rotate-180 shrink-0 text-[#21285B]"
+                                                aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none"
+                                                viewBox="0 0 10 6">
+                                                <path stroke="currentColor" stroke-linecap="round"
+                                                    stroke-linejoin="round" stroke-width="2" d="M9 5 5 1 1 5" />
+                                            </svg>
+                                        </button>
+                                    </h2>
+                                    <div id="accordion-flush-body-4" class="hidden px-[29px]"
+                                        aria-labelledby="accordion-flush-heading-4">
+                                        <div class="pb-5 text-[#565656]">
+                                            <input type="checkbox" id="skill1" name="skill1" value="Bike">
+                                            <label for="skill1">Computer Skill</label><br>
+                                            <input type="checkbox" id="skill2" name="skill2" value="Car">
+                                            <label for="skill2"> Movie Theatre</label><br>
+                                            <input type="checkbox" id="skill3" name="skill3" value="Boat">
+                                            <label for="skill3">Arcade Game</label><br>
+                                            <input type="checkbox" id="skill4" name="skill4" value="Bike">
+                                            <label for="skill4">Employment Asst.</label><br>
+                                            <input type="checkbox" id="skill5" name="skill5" value="Car">
+                                            <label for="skill5"> Life Skill</label><br>
+                                            <input type="checkbox" id="skill6" name="skill6" value="Boat">
+                                            <label for="skill6">Lorem Impsum</label><br>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Social And Community Participation section -->
+                            <div class="social_filter_checkbox_section">
+                                <div id="accordion-flush" data-accordion="collapse"
+                                    data-active-classes="bg-white dark:bg-white text-[#001054]"
+                                    data-inactive-classes="text-[#001054]">
+                                    <h2 id="accordion-flush-heading-1">
+                                        <button type="button"
+                                            class="flex items-center justify-between w-full py-5 font-medium rtl:text-right text-[#001054] gap-3 px-3 text-lg text-start"
+                                            data-accordion-target="#accordion-flush-body-1" aria-expanded="true"
+                                            aria-controls="accordion-flush-body-1">
+                                            <span class="collapse_title">Social And Community Participation</span>
+                                            <svg data-accordion-icon class="w-3 h-3 rotate-180 shrink-0 text-[#21285B]"
+                                                aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none"
+                                                viewBox="0 0 10 6">
+                                                <path stroke="currentColor" stroke-linecap="round"
+                                                    stroke-linejoin="round" stroke-width="2" d="M9 5 5 1 1 5" />
+                                            </svg>
+                                        </button>
+                                    </h2>
+                                    <div id="accordion-flush-body-1" class="hidden px-[29px]"
+                                        aria-labelledby="accordion-flush-heading-1">
+                                        <div class="pb-5 text-[#565656]">
+                                            <input type="checkbox" id="skill1" name="skill1" value="Bike">
+                                            <label for="skill1">Computer Skill</label><br>
+                                            <input type="checkbox" id="skill2" name="skill2" value="Car">
+                                            <label for="skill2"> Movie Theatre</label><br>
+                                            <input type="checkbox" id="skill3" name="skill3" value="Boat">
+                                            <label for="skill3">Arcade Game</label><br>
+                                            <input type="checkbox" id="skill4" name="skill4" value="Bike">
+                                            <label for="skill4">Employment Asst.</label><br>
+                                            <input type="checkbox" id="skill5" name="skill5" value="Car">
+                                            <label for="skill5"> Life Skill</label><br>
+                                            <input type="checkbox" id="skill6" name="skill6" value="Boat">
+                                            <label for="skill6">Lorem Impsum</label><br>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Improved Daily Living Skill section -->
+                            <div class="social_filter_checkbox_section">
+                                <div id="accordion-flush1" data-accordion="collapse"
+                                    data-active-classes="bg-white dark:bg-white text-gray-900 dark:text-black"
+                                    data-inactive-classes="text-gray-500 dark:text-gray-400">
+                                    <h2 id="accordion-flush-heading-2">
+                                        <button type="button"
+                                            class="flex items-center justify-between w-full py-5 font-medium rtl:text-right text-[#001054] gap-3 px-3 text-lg"
+                                            data-accordion-target="#accordion-flush-body-2" aria-expanded="true"
+                                            aria-controls="accordion-flush-body-2">
+                                            <span class="collapse_title">Improved Daily Living Skill</span>
+                                            <svg data-accordion-icon class="w-3 h-3 rotate-180 shrink-0 text-[#21285B]"
+                                                aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none"
+                                                viewBox="0 0 10 6">
+                                                <path stroke="currentColor" stroke-linecap="round"
+                                                    stroke-linejoin="round" stroke-width="2" d="M9 5 5 1 1 5" />
+                                            </svg>
+                                        </button>
+                                    </h2>
+                                    <div id="accordion-flush-body-2" class="hidden px-[29px]"
+                                        aria-labelledby="accordion-flush-heading-2">
+                                        <div class="pb-5 text-[#565656]">
+                                            <input type="checkbox" id="ImpSkill1" name="ImpSkill1" value="Bike">
+                                            <label for="vehicle1">Computer Skill</label><br>
+                                            <input type="checkbox" id="ImpSkill2" name="ImpSkill2" value="Car">
+                                            <label for="vehicle2"> Movie Theatre</label><br>
+                                            <input type="checkbox" id="ImpSkill3" name="ImpSkill3" value="Boat">
+                                            <label for="vehicle3">Arcade Game</label><br>
+                                            <input type="checkbox" id="ImpSkill4" name="ImpSkill4" value="Bike">
+                                            <label for="vehicle1">Employment Asst.</label><br>
+                                            <input type="checkbox" id="ImpSkill5" name="ImpSkill5" value="Car">
+                                            <label for="vehicle2"> Life Skill</label><br>
+                                            <input type="checkbox" id="ImpSkill6" name="ImpSkill6" value="Boat">
+                                            <label for="vehicle3">Lorem Impsum</label><br>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Improved Daily Living Skill section -->
+                            <div class="social_filter_checkbox_section">
+                                <div id="accordion-flush2" data-accordion="collapse"
+                                    data-active-classes="bg-white dark:bg-white text-gray-900 dark:text-black"
+                                    data-inactive-classes="text-gray-500 dark:text-gray-400">
+                                    <h2 id="accordion-flush-heading-3">
+                                        <button type="button"
+                                            class="flex items-center justify-between w-full py-5 font-medium rtl:text-right text-[#001054] gap-3 px-3 text-lg"
+                                            data-accordion-target="#accordion-flush-body-3" aria-expanded="true"
+                                            aria-controls="accordion-flush-body-3">
+                                            <span class="collapse_title">Improved Daily Living Skill</span>
+                                            <svg data-accordion-icon class="w-3 h-3 rotate-180 shrink-0 text-[#21285B]"
+                                                aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none"
+                                                viewBox="0 0 10 6">
+                                                <path stroke="currentColor" stroke-linecap="round"
+                                                    stroke-linejoin="round" stroke-width="2" d="M9 5 5 1 1 5" />
+                                            </svg>
+                                        </button>
+                                    </h2>
+                                    <div id="accordion-flush-body-3" class="hidden px-[29px]"
+                                        aria-labelledby="accordion-flush-heading-3">
+                                        <div class="pb-5 text-[#565656]">
+                                            <input type="checkbox" id="ImpSkill1" name="ImpSkill1" value="Bike">
+                                            <label for="vehicle1">Computer Skill</label><br>
+                                            <input type="checkbox" id="ImpSkill2" name="ImpSkill2" value="Car">
+                                            <label for="vehicle2"> Movie Theatre</label><br>
+                                            <input type="checkbox" id="ImpSkill3" name="ImpSkill3" value="Boat">
+                                            <label for="vehicle3">Arcade Game</label><br>
+                                            <input type="checkbox" id="ImpSkill4" name="ImpSkill4" value="Bike">
+                                            <label for="vehicle1">Employment Asst.</label><br>
+                                            <input type="checkbox" id="ImpSkill5" name="ImpSkill5" value="Car">
+                                            <label for="vehicle2"> Life Skill</label><br>
+                                            <input type="checkbox" id="ImpSkill6" name="ImpSkill6" value="Boat">
+                                            <label for="vehicle3">Lorem Impsum</label><br>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- right div -->
+                <div class="lg:col-span-9 col-span-7 grid lg:grid-cols-3 grid-cols-1 gap-5">
+                    <!-- card 1 -->
+                    <div class="event_card">
+                        <img src="/src/images/enent_card_kid.png" alt="">
+                        <button class="img_btn">Movie</button>
+                        <div class="event_card_text_div">
+                            <div class="date_location_div">
+                                <div class="time_div">
+                                    <img src="/src/images/calender.png" alt="">
+                                    <p class="time_text">March 02, 2024</p>
+                                </div>
+                                <div class="time_div">
+                                    <img src="/src/images/locatioin.svg" alt="">
+                                    <p class="time_text">Sidney</p>
+                                </div>
+                            </div>
+                            <h4 class="event_card_title">Lorem Ipsum is simply dummy text of the
+                                printing and typesetting.</h4>
+                            <div class="read_more_div">
+                                <p>Details</p>
+                                <img src="/src/images/arrow_right_icon.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- card 1 -->
+                    <div class="event_card">
+                        <img src="/src/images/enent_card_kid.png" alt="">
+                        <button class="img_btn">Movie</button>
+                        <div class="event_card_text_div">
+                            <div class="date_location_div">
+                                <div class="time_div">
+                                    <img src="/src/images/calender.png" alt="">
+                                    <p class="time_text">March 02, 2024</p>
+                                </div>
+                                <div class="time_div">
+                                    <img src="/src/images/locatioin.svg" alt="">
+                                    <p class="time_text">Sidney</p>
+                                </div>
+                            </div>
+                            <h4 class="event_card_title">Lorem Ipsum is simply dummy text of the
+                                printing and typesetting.</h4>
+                            <div class="read_more_div">
+                                <p>Details</p>
+                                <img src="/src/images/arrow_right_icon.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- card 1 -->
+                    <div class="event_card">
+                        <img src="/src/images/enent_card_kid.png" alt="">
+                        <button class="img_btn">Movie</button>
+                        <div class="event_card_text_div">
+                            <div class="date_location_div">
+                                <div class="time_div">
+                                    <img src="/src/images/calender.png" alt="">
+                                    <p class="time_text">March 02, 2024</p>
+                                </div>
+                                <div class="time_div">
+                                    <img src="/src/images/locatioin.svg" alt="">
+                                    <p class="time_text">Sidney</p>
+                                </div>
+                            </div>
+                            <h4 class="event_card_title">Lorem Ipsum is simply dummy text of the
+                                printing and typesetting.</h4>
+                            <div class="read_more_div">
+                                <p>Details</p>
+                                <img src="/src/images/arrow_right_icon.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- card 1 -->
+                    <div class="event_card ">
+                        <img src="/src/images/enent_card_kid.png" alt="">
+                        <button class="img_btn">Movie</button>
+                        <div class="event_card_text_div">
+                            <div class="date_location_div">
+                                <div class="time_div">
+                                    <img src="/src/images/calender.png" alt="">
+                                    <p class="time_text">March 02, 2024</p>
+                                </div>
+                                <div class="time_div">
+                                    <img src="/src/images/locatioin.svg" alt="">
+                                    <p class="time_text">Sidney</p>
+                                </div>
+                            </div>
+                            <h4 class="event_card_title">Lorem Ipsum is simply dummy text of the
+                                printing and typesetting.</h4>
+                            <div class="read_more_div">
+                                <p>Details</p>
+                                <img src="/src/images/arrow_right_icon.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- card 1 -->
+                    <div class="event_card">
+                        <img src="/src/images/enent_card_kid.png" alt="">
+                        <button class="img_btn">Movie</button>
+                        <div class="event_card_text_div">
+                            <div class="date_location_div">
+                                <div class="time_div">
+                                    <img src="/src/images/calender.png" alt="">
+                                    <p class="time_text">March 02, 2024</p>
+                                </div>
+                                <div class="time_div">
+                                    <img src="/src/images/locatioin.svg" alt="">
+                                    <p class="time_text">Sidney</p>
+                                </div>
+                            </div>
+                            <h4 class="event_card_title">Lorem Ipsum is simply dummy text of the
+                                printing and typesetting.</h4>
+                            <div class="read_more_div">
+                                <p>Details</p>
+                                <img src="/src/images/arrow_right_icon.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- card 1 -->
+                    <div class="event_card">
+                        <img src="/src/images/enent_card_kid.png" alt="">
+                        <button class="img_btn">Movie</button>
+                        <div class="event_card_text_div">
+                            <div class="date_location_div">
+                                <div class="time_div">
+                                    <img src="/src/images/calender.png" alt="">
+                                    <p class="time_text">March 02, 2024</p>
+                                </div>
+                                <div class="time_div">
+                                    <img src="/src/images/locatioin.svg" alt="">
+                                    <p class="time_text">Sidney</p>
+                                </div>
+                            </div>
+                            <h4 class="event_card_title">Lorem Ipsum is simply dummy text of the
+                                printing and typesetting.</h4>
+                            <div class="read_more_div">
+                                <p>Details</p>
+                                <img src="/src/images/arrow_right_icon.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- card 1 -->
+                    <div class="event_card ">
+                        <img src="/src/images/enent_card_kid.png" alt="">
+                        <button class="img_btn">Movie</button>
+                        <div class="event_card_text_div">
+                            <div class="date_location_div">
+                                <div class="time_div">
+                                    <img src="/src/images/calender.png" alt="">
+                                    <p class="time_text">March 02, 2024</p>
+                                </div>
+                                <div class="time_div">
+                                    <img src="/src/images/locatioin.svg" alt="">
+                                    <p class="time_text">Sidney</p>
+                                </div>
+                            </div>
+                            <h4 class="event_card_title">Lorem Ipsum is simply dummy text of the
+                                printing and typesetting.</h4>
+                            <div class="read_more_div">
+                                <p>Details</p>
+                                <img src="/src/images/arrow_right_icon.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- card 1 -->
+                    <div class="event_card">
+                        <img src="/src/images/enent_card_kid.png" alt="">
+                        <button class="img_btn">Movie</button>
+                        <div class="event_card_text_div">
+                            <div class="date_location_div">
+                                <div class="time_div">
+                                    <img src="/src/images/calender.png" alt="">
+                                    <p class="time_text">March 02, 2024</p>
+                                </div>
+                                <div class="time_div">
+                                    <img src="/src/images/locatioin.svg" alt="">
+                                    <p class="time_text">Sidney</p>
+                                </div>
+                            </div>
+                            <h4 class="event_card_title">Lorem Ipsum is simply dummy text of the
+                                printing and typesetting.</h4>
+                            <div class="read_more_div">
+                                <p>Details</p>
+                                <img src="/src/images/arrow_right_icon.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- card 1 -->
+                    <div class="event_card">
+                        <img src="/src/images/enent_card_kid.png" alt="">
+                        <button class="img_btn">Movie</button>
+                        <div class="event_card_text_div">
+                            <div class="date_location_div">
+                                <div class="time_div">
+                                    <img src="/src/images/calender.png" alt="">
+                                    <p class="time_text">March 02, 2024</p>
+                                </div>
+                                <div class="time_div">
+                                    <img src="/src/images/locatioin.svg" alt="">
+                                    <p class="time_text">Sidney</p>
+                                </div>
+                            </div>
+                            <h4 class="event_card_title">Lorem Ipsum is simply dummy text of the
+                                printing and typesetting.</h4>
+                            <div class="read_more_div">
+                                <p>Details</p>
+                                <img src="/src/images/arrow_right_icon.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- footer section -->
+    <footer class="footer_section">
+        <div class="container">
+            <div class="footer_social_grid">
+                <div class="footer_logo">
+                    <img src="/src/images/facebook.png" alt="facebook">
+                </div>
+                <div class="footer_logo">
+                    <img src="/src/images/linkedin.png" alt="linkedin">
+                </div>
+                <div class="footer_logo">
+                    <img src="/src/images/youtube.png" alt="youtube">
+                </div>
+                <div class="footer_logo">
+                    <img src="/src/images/x.png" alt="x">
+                </div>
+                <div class="footer_logo">
+                    <img src="/src/images/insta.png" alt="instagram">
+                </div>
+            </div>
+            <div>
+                <ul class="footer_nav_links">
+                    <li><a href="">Home</a></li>
+                    <li><a href="">About us</a></li>
+                    <li><a href="">Event</a></li>
+                    <li><a href="">SERVICES</a></li>
+                    <li><a href="">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer_bottom_text">
+                <p>© 2024 beyondfun.com.au. All rights reserved </p>
+                <p class="hidden md:block">|</p>
+                <div class="footer_bottom_text_links">
+                    <a href=""> Privacy Policy </a>
+                    <a href=""> Terms & Condition </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const navLinks = document.querySelector('.nav-links')
+        function onToggleMenu(e) {
+            e.name = e.name === 'menu-outline' ? 'close-outline' : 'menu-outline'
+            navLinks.classList.toggle('top-[1px]')
+        }
+
+        $(document).ready(function () {
+            $('.js-example-basic-multiple').select2();
+        });
+
+        $(document).ready(function () {
+            // owl carousel
+            $("#serviceSlider").owlCarousel({
+                slideBy: 1,
+                items: 1,
+                loop: true,
+            });
+            $("#onGoingSlider").owlCarousel({
+                slideBy: 1,
+                items: 2,
+                loop: true,
+                dots: false,
+                nav: true,
+                navText: [
+                    "<ion-icon name='chevron-back-outline' class='text-[#21285B] text-3xl bg-white rounded-full p-3'></ion-icon>",
+                    "<ion-icon name='chevron-forward-outline' class='text-[#21285B] text-3xl bg-white rounded-full p-3'></ion-icon>"
+                ],
+                responsive: {
+                    0: {
+                        items: 1,
+                    },
+                    768: {
+                        items: 2,
+                    },
+                },
+            });
+        }); 
+    </script>
+    <!-- flowbite link -->
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <!-- owl links -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/jquery.mousewheel.js"></script>
+</body>
+
+</html>
